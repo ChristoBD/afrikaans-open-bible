@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="af">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afrikaanse Ope Bybel — Vordering / Progress</title>
+  <style>
+    :root { color-scheme: light; --ink:#1c1917; --muted:#57534e; --line:#e7e5e4; --bg:#fafaf9; --card:#fff; --bar:#0f766e; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.45 system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+    main { max-width: 920px; margin: 0 auto; padding: 1.25rem; }
+    h1 { font-size: 1.35rem; margin: 0 0 .25rem; }
+    .label { font-weight: 650; }
+    .notice { background: #fff7ed; border: 1px solid #fed7aa; padding: .7rem .85rem; margin: 1rem 0; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+    .stat { background: var(--card); border: 1px solid var(--line); padding: .85rem; }
+    .stat b { display: block; font-size: 1.7rem; line-height: 1.1; }
+    .bar { height: 8px; background: #e7e5e4; margin: .9rem 0 1.1rem; }
+    .bar > span { display: block; height: 100%; width: 0; background: var(--bar); }
+    .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.4rem, 1fr)); gap: .4rem; }
+    .tile { min-height: 3.1rem; padding: .35rem .4rem; border: 1px solid var(--line); font-size: .78rem; overflow-wrap: anywhere; }
+    .tile small { display: block; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; background: var(--card); }
+    th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid var(--line); }
+    .muted { color: var(--muted); }
+    @media (max-width: 560px) { .stats { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Afrikaanse Ope Bybel</h1>
+    <p class="label">AI-ondersteun, nagegaan deur Christo</p>
+    <p class="muted">AI-assisted, reviewed by Christo</p>
+    <p class="notice">Loods: Johannes 1:1 is nagegaan deur Christo. Die ander konsepverse is nog onnagegaan. Nie vir publikasie of liturgiese gebruik nie.<br>
+      Pilot: John 1:1 has been reviewed by Christo. The other drafted verses are still unreviewed. Not for publication or liturgical use.</p>
+    <div class="stats">
+      <div class="stat"><span>Konsep / Drafted</span><b id="drafted">—</b><span class="muted" id="drafted-of">van / of 31,102</span></div>
+      <div class="stat"><span>Nagegaan / Reviewed</span><b id="reviewed">—</b><span class="muted">reviewed-by-christo</span></div>
+    </div>
+    <div class="bar" aria-hidden="true"><span id="bar"></span></div>
+    <p class="muted" id="extra"></p>
+    <h2>Boeke / Books</h2>
+    <div class="tiles" id="tiles"></div>
+    <h2>Tydperk / Period</h2>
+    <table>
+      <thead><tr><th></th><th>Konsep / Drafted</th><th>Nagegaan / Reviewed</th></tr></thead>
+      <tbody id="periods"></tbody>
+    </table>
+    <p class="muted" id="status">Laai vordering… / Loading progress…</p>
+  </main>
+  <script>
+    const fmt = (n) => Number(n).toLocaleString("en-ZA");
+    function shade(drafted, total) {
+      const p = total ? Math.min(1, drafted / total) : 0;
+      const light = 96 - Math.round(p * 42);
+      return "hsl(174 35% " + light + "%)";
+    }
+    function inPeriod(day, kind, now) {
+      const d = new Date(day + "T00:00:00");
+      if (kind === "day") return day === now.day;
+      if (kind === "month") return day.slice(0, 7) === now.month;
+      if (kind === "year") return day.slice(0, 4) === now.year;
+      const start = new Date(now.date);
+      const weekday = (start.getDay() + 6) % 7;
+      start.setDate(start.getDate() - weekday);
+      const end = new Date(start);
+      end.setDate(start.getDate() + 7);
+      return d >= start && d < end;
+    }
+    function sumDays(days, kind, now) {
+      return days.reduce((acc, row) => {
+        if (inPeriod(row.date, kind, now)) {
+          acc.drafted += row.drafted;
+          acc.reviewed += row.reviewed;
+        }
+        return acc;
+      }, { drafted: 0, reviewed: 0 });
+    }
+    fetch("progress.json")
+      .then((r) => { if (!r.ok) throw new Error("progress.json"); return r.json(); })
+      .then((data) => {
+        document.getElementById("drafted").textContent = fmt(data.drafted);
+        document.getElementById("reviewed").textContent = fmt(data.reviewed);
+        document.getElementById("drafted-of").textContent = "van / of " + fmt(data.canon_verses);
+        const pct = data.canon_verses ? (100 * data.drafted / data.canon_verses) : 0;
+        document.getElementById("bar").style.width = pct + "%";
+        document.getElementById("extra").textContent =
+          "Betwis en met voetnoot / Disputed-footnoted: " + fmt(data.disputed) +
+          " · Hoofstukke volledig in konsep / Chapters fully drafted: " + fmt(data.chapters_fully_drafted) +
+          " · Hoofstukke volledig nagegaan / Chapters fully reviewed: " + fmt(data.chapters_fully_reviewed);
+        const tiles = document.getElementById("tiles");
+        data.books.forEach((book) => {
+          const el = document.createElement("div");
+          el.className = "tile";
+          el.style.background = shade(book.drafted, book.canon_verses);
+          el.title = book.name_af + ": " + book.drafted + " / " + book.canon_verses;
+          el.innerHTML = book.name_af + "<small>" + book.drafted + " / " + book.canon_verses + "</small>";
+          tiles.appendChild(el);
+        });
+        const today = new Date();
+        const y = today.getFullYear();
+        const m = String(today.getMonth() + 1).padStart(2, "0");
+        const d = String(today.getDate()).padStart(2, "0");
+        const now = {
+          date: today,
+          day: y + "-" + m + "-" + d,
+          month: y + "-" + m,
+          year: String(y)
+        };
+        const labels = [
+          ["day", "Vandag / Today"],
+          ["week", "Hierdie week / This week"],
+          ["month", "Hierdie maand / This month"],
+          ["year", "Hierdie jaar / This year"]
+        ];
+        const body = document.getElementById("periods");
+        labels.forEach(([kind, label]) => {
+          const counts = sumDays(data.days || [], kind, now);
+          const tr = document.createElement("tr");
+          tr.innerHTML = "<td>" + label + "</td><td>" + fmt(counts.drafted) + "</td><td>" + fmt(counts.reviewed) + "</td>";
+          body.appendChild(tr);
+        });
+        document.getElementById("status").textContent = "Bron van datums / Date source: " + data.date_source;
+      })
+      .catch(() => {
+        document.getElementById("status").textContent = "Kon nie progress.json laai nie. / Could not load progress.json.";
+      });
+  </script>
+</body>
+</html>

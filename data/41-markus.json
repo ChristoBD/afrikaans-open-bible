@@ -1,0 +1,12 @@
+[
+  {
+    "book": "Markus",
+    "chapter": 1,
+    "verse": 1,
+    "af": "Dit is die begin van die evangelie van Jesus Christus, die Seun van God.",
+    "status": "disputed-footnoted",
+    "bsb": "This is the beginning of the gospel of Jesus Christ, the Son of God.",
+    "note": "The BSB includes “the Son of God”, following ECM, NE, BYZ and TR.",
+    "footnote": "Die BSB lees: „die Seun van God”, soos ECM, NE, BYZ en TR. SBL en WH lees net: „die begin van die evangelie van Jesus Christus.”"
+  }
+]

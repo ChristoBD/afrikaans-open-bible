@@ -1,0 +1,132 @@
+[
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 1,
+    "af": "Van die ouderling. Aan die uitverkore dame en haar kinders, wat ek in die waarheid liefhet—en nie net ek nie, maar ook almal wat die waarheid ken—",
+    "status": "ai-draft",
+    "bsb": "The elder, To the chosen lady and her children, whom I love in the truth—and not I alone, but also all who know the truth—",
+    "note": "“die uitverkore dame” renders ἐκλεκτὴ κυρία. It may refer to an individual woman or figuratively to a congregation; the name forms Eklekte or Kyria are also possible. “in die waarheid” can also mean “sincerely”.",
+    "footnote": null
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 2,
+    "af": "vanweë die waarheid wat in ons bly en vir ewig by ons sal wees:",
+    "status": "ai-draft",
+    "bsb": "because of the truth that abides in us and will be with us forever:",
+    "note": "Verse 2 continues the sentence from verse 1 and gives the reason for the elder’s love.",
+    "footnote": null
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 3,
+    "af": "Genade, barmhartigheid en vrede van God die Vader en van Jesus Christus, die Seun van die Vader, sal in waarheid en liefde by ons wees.",
+    "status": "disputed-footnoted",
+    "bsb": "Grace, mercy, and peace from God the Father and from Jesus Christ, the Son of the Father, will be with us in truth and love.",
+    "note": "The future tense is kept, as in the Greek and the BSB, rather than changing it to a wish (“mag … wees”).",
+    "footnote": "Die MSB lees: „van die Here Jesus Christus”. Die BSB en die kritiese Griekse teks lees: „van Jesus Christus”."
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 4,
+    "af": "Ek was baie bly toe ek gevind het dat sommige van jou kinders volgens die waarheid lewe, net soos ons die gebod van die Vader ontvang het.",
+    "status": "ai-draft",
+    "bsb": "I was overjoyed to find some of your children walking in the truth, just as the Father has commanded us.",
+    "note": "Greek περιπατέω, literally “to walk”, is rendered with “lewe” in verses 4 and 6. The fuller Greek wording, “just as we received a commandment from the Father”, is retained.",
+    "footnote": null
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 5,
+    "af": "En nou doen ek ’n beroep op jou, liewe dame—ek skryf nie ’n nuwe gebod aan jou nie, maar die gebod wat ons van die begin af gehad het—dat ons mekaar moet liefhê.",
+    "status": "ai-draft",
+    "bsb": "And now I urge you, dear lady—not as a new commandment to you, but one we have had from the beginning—that we love one another.",
+    "note": "The Greek includes γράφων (“writing”), which the English BSB leaves out.",
+    "footnote": null
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 6,
+    "af": "En dit is liefde: dat ons volgens Sy gebooie lewe. Dit is die gebod wat julle van die begin af gehoor het: dat julle in die liefde moet lewe.",
+    "status": "ai-draft",
+    "bsb": "And this is love, that we walk according to His commandments. This is the very commandment you have heard from the beginning, that you must walk in love.",
+    "note": "The final Greek phrase is literally “in it”. The feminine pronoun can refer to love or to the commandment; “in die liefde” follows the BSB.",
+    "footnote": null
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 7,
+    "af": "Want baie bedrieërs het die wêreld ingegaan, mense wat nie bely dat Jesus Christus as mens gekom het nie. So iemand is die bedrieër en die antichris.",
+    "status": "disputed-footnoted",
+    "bsb": "For many deceivers have gone out into the world, refusing to confess the coming of Jesus Christ in the flesh. Any such person is the deceiver and the antichrist.",
+    "note": "Literally “Jesus Christ coming in the flesh”. The Greek present participle can refer to the incarnation; some readers also connect it with Christ’s future coming.",
+    "footnote": "Die MSB lees: „het die wêreld ingekom” (εἰσῆλθον). Die BSB en die kritiese Griekse teks lees: „het uitgegaan” (ἐξῆλθον)."
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 8,
+    "af": "Wees op julle hoede, sodat julle nie verloor waarvoor ons gewerk het nie, maar julle volle beloning ontvang.",
+    "status": "disputed-footnoted",
+    "bsb": "Watch yourselves, so that you do not lose what we have worked for, but that you may be fully rewarded.",
+    "note": "The MSB English text matches the BSB in this verse, but the official MSB translation tables give first-person plural Greek verbs. The Afrikaans footnote records this discrepancy.",
+    "footnote": "Die BSB lees: „sodat julle nie verloor waarvoor ons gewerk het nie, maar julle volle beloning ontvang”. Sommige Griekse uitgawes lees: „waarvoor julle gewerk het” (TH, NE en WH, volgens die bronvoetnotas). Die Griekse teks in die MSB se vertaaltabelle lees: „sodat ons nie verloor waarvoor ons gewerk het nie, maar ons volle beloning ontvang”, hoewel die Engelse teks van die MSB hier „julle” gebruik."
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 9,
+    "af": "Elkeen wat verder gaan en nie by die leer van Christus bly nie, het nie God nie. Wie by hierdie leer bly, het sowel die Vader as die Seun.",
+    "status": "disputed-footnoted",
+    "bsb": "Anyone who runs ahead without remaining in the teaching of Christ does not have God. Whoever remains in His teaching has both the Father and the Son.",
+    "note": "Greek προάγω means to go on ahead, implying going beyond Christ’s teaching. “die leer van Christus” can mean the teaching given by Christ or the teaching about Christ.",
+    "footnote": "Die MSB lees: „Elkeen wat oortree” en „Wie by die leer van Christus bly”. Die BSB en die kritiese Griekse teks lees: „Elkeen wat verder gaan” en „Wie by die leer bly”."
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 10,
+    "af": "As iemand na julle toe kom en nie hierdie leer bring nie, moet julle hom nie in julle huis ontvang nie en hom nie eers groet nie.",
+    "status": "ai-draft",
+    "bsb": "If anyone comes to you but does not bring this teaching, do not receive him into your home or even greet him.",
+    "note": "The greeting is literally “to say rejoice”, a customary greeting.",
+    "footnote": null
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 11,
+    "af": "Want wie so iemand groet, word deelgenoot aan sy bose dade.",
+    "status": "ai-draft",
+    "bsb": "Whoever greets such a person shares in his evil deeds.",
+    "note": "The Greek begins with γάρ (“for”), which is retained here although the BSB omits it.",
+    "footnote": null
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 12,
+    "af": "Ek het baie om aan julle te skryf, maar ek wou dit nie met papier en ink doen nie. Ek hoop eerder om na julle toe te kom en persoonlik met julle te praat, sodat ons vreugde volkome kan wees.",
+    "status": "disputed-footnoted",
+    "bsb": "I have many things to write to you, but I would prefer not to do so with paper and ink. Instead, I hope to come and speak with you face to face, so that our joy may be complete.",
+    "note": null,
+    "footnote": "Letterlik: „mond aan mond”. Sommige Griekse uitgawes (SBL en WH) lees: „julle vreugde” in plaas van „ons vreugde”. Die MSB gebruik ’n ander Griekse werkwoord vir „kom” (ἐλθεῖν; die BSB het γενέσθαι), met dieselfde algemene betekenis."
+  },
+  {
+    "book": "2 Johannes",
+    "chapter": 1,
+    "verse": 13,
+    "af": "Die kinders van jou uitverkore suster stuur vir jou groete.",
+    "status": "disputed-footnoted",
+    "bsb": "The children of your elect sister send you greetings.",
+    "note": "The same Greek word ἐκλεκτός is translated “uitverkore” in verses 1 and 13.",
+    "footnote": "Die MSB, die Bisantynse teks en die Textus Receptus voeg aan die einde „Amen.” by."
+  }
+]
