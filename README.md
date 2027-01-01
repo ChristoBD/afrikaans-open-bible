@@ -34,12 +34,21 @@ CC0 1.0 Universal, matching the BSB and MSB. See `LICENSE`.
 
 One Markdown file per book in `books/`, with matching JSON in `data/`.
 
-Books so far:
-
-- Obadja (21 verses)
-- 2 Johannes (13 verses)
+Books so far: all 66 books have chapter 1 verse 1. Obadja (21 verses) and 2 Johannes (13 verses) are drafted in full. The other books currently contain only 1:1.
 
 Contributions and corrections are welcome via issues.
+
+### Progress
+
+A static progress page is in `index.html` and reads `progress.json`. After this branch is on `main`, enable GitHub Pages under Settings → Pages → Deploy from branch → `main` / root.
+
+Rebuild the figures with:
+
+```
+python3 scripts/build_progress.py --bsb path/to/bsb.txt
+```
+
+If `data/canon.json` already exists, `python3 scripts/build_progress.py` is enough. The script reads every book file in `data/`, recounts drafted, reviewed, and disputed verses, and writes `progress.json`.
 
 ## Afrikaans
 
@@ -73,9 +82,18 @@ CC0 1.0 Universal, dieselfde as die BSB en MSB. Sien `LICENSE`.
 
 Een Markdown-lêer per boek in `books/`, met ooreenstemmende JSON in `data/`.
 
-Boeke tot dusver:
-
-- Obadja (21 verse)
-- 2 Johannes (13 verse)
+Boeke tot dusver: al 66 boeke het hoofstuk 1 vers 1. Obadja (21 verse) en 2 Johannes (13 verse) is volledig in konsep. Die ander boeke het tans net 1:1.
 
 Bydraes en korreksies is welkom via issues.
+
+### Vordering
+
+’n Statiese vorderingsblad is in `index.html` en lees `progress.json`. Nadat hierdie tak op `main` is, skakel GitHub Pages aan onder Settings → Pages → Deploy from branch → `main` / root.
+
+Herbou die syfers met:
+
+```
+python3 scripts/build_progress.py --bsb path/to/bsb.txt
+```
+
+As `data/canon.json` reeds bestaan, is `python3 scripts/build_progress.py` genoeg. Die skrip lees elke boeklêer in `data/`, tel konsep-, nagegaande en betwiste verse, en skryf `progress.json`.
