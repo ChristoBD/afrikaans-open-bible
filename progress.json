@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T20:54:38+00:00",
+  "generated_at": "2027-01-01T21:25:26+00:00",
   "canon_verses": 31102,
   "drafted": 98,
-  "reviewed": 0,
+  "reviewed": 1,
   "disputed": 19,
-  "ai_draft": 79,
+  "ai_draft": 78,
   "chapters_fully_drafted": 2,
   "chapters_fully_reviewed": 0,
   "date_source": "git",
@@ -561,9 +561,9 @@
       "name_af": "Johannes",
       "canon_verses": 879,
       "drafted": 1,
-      "reviewed": 0,
+      "reviewed": 1,
       "disputed": 0,
-      "ai_draft": 1,
+      "ai_draft": 0,
       "chapters_fully_drafted": 0,
       "chapters_fully_reviewed": 0,
       "chapters": 21
@@ -872,7 +872,7 @@
     {
       "date": "2027-01-01",
       "drafted": 98,
-      "reviewed": 0
+      "reviewed": 1
     }
   ]
 }
