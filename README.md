@@ -1,12 +1,12 @@
-# Afrikaans Open Bible
+# Afrikaanse Ope Bybel
 
-**Working name / Werkstitel**
+English gloss: Afrikaans Open Bible
 
 Label: **AI-assisted, reviewed by Christo**
 
 ## English
 
-Afrikaans Open Bible is an open, AI-assisted modern Afrikaans Bible translation from the public-domain Berean Standard Bible (BSB), the Majority Standard Bible (MSB), and the Hebrew and Greek behind them.
+Afrikaanse Ope Bybel (Afrikaans Open Bible) is an open, AI-assisted modern Afrikaans Bible translation from the public-domain Berean Standard Bible (BSB), the Majority Standard Bible (MSB), and the Hebrew and Greek behind them.
 
 **Status: PILOT, UNREVIEWED AI DRAFTS.** No verse has been reviewed yet. This text is not for publication or liturgical use.
 
@@ -52,7 +52,7 @@ If `data/canon.json` already exists, `python3 scripts/build_progress.py` is enou
 
 ## Afrikaans
 
-Afrikaans Open Bible is ’n oop, KI-ondersteunde moderne Afrikaanse Bybelvertaling uit die Berean Standard Bible (BSB) en die Majority Standard Bible (MSB), albei in die publieke domein, en uit die Hebreeus en Grieks daaragter.
+Afrikaanse Ope Bybel is ’n oop, KI-ondersteunde moderne Afrikaanse Bybelvertaling uit die Berean Standard Bible (BSB) en die Majority Standard Bible (MSB), albei in die publieke domein, en uit die Hebreeus en Grieks daaragter.
 
 **Status: LOODS, ONNAGEGAANDE KI-KONSEPTE.** Nog geen vers is nagegaan nie. Hierdie teks is nie vir publikasie of liturgiese gebruik nie.
 

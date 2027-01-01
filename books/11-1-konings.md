@@ -1,6 +1,6 @@
 # 1 Konings
 
-**Afrikaans Open Bible** (werkstitel)
+**Afrikaanse Ope Bybel**
 
 **AI-ondersteun, nagegaan deur Christo (konsep — nog nie nagegaan nie)**
 
