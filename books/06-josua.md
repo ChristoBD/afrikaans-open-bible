@@ -21,8 +21,8 @@ AI-assisted, reviewed by Christo — draft; no verse has been reviewed yet.
 ## Teks
 
 ### 1:1
-Ná die dood van Moses, Sy dienaar, het die HERE met Josua, die seun van Nun, Moses se helper, gepraat en gesê:
+Ná die dood van Moses, die dienaar van die HERE, het die HERE vir Josua, die seun van Nun, Moses se helper, gesê:
 
 status: ai-draft
 bron (BSB): Now after the death of His servant Moses, the LORD spoke to Joshua son of Nun, Moses’ assistant, saying,
-vertaalnota: “Sy dienaar” refers to Moses as the servant of the LORD.
+vertaalnota: The BSB “His servant Moses” is rendered “Moses, die dienaar van die HERE”.

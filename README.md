@@ -8,7 +8,7 @@ Label: **AI-assisted, reviewed by Christo**
 
 Afrikaanse Ope Bybel (Afrikaans Open Bible) is an open, AI-assisted modern Afrikaans Bible translation from the public-domain Berean Standard Bible (BSB), the Majority Standard Bible (MSB), and the Hebrew and Greek behind them.
 
-**Status: PILOT, UNREVIEWED AI DRAFTS.** No verse has been reviewed yet. This text is not for publication or liturgical use.
+**Status: PILOT.** Johannes 1:1 has been reviewed by Christo. Every other drafted verse is still an unreviewed AI draft. This text is not for publication or liturgical use.
 
 ### Sources
 
@@ -54,7 +54,7 @@ If `data/canon.json` already exists, `python3 scripts/build_progress.py` is enou
 
 Afrikaanse Ope Bybel is ’n oop, KI-ondersteunde moderne Afrikaanse Bybelvertaling uit die Berean Standard Bible (BSB) en die Majority Standard Bible (MSB), albei in die publieke domein, en uit die Hebreeus en Grieks daaragter.
 
-**Status: LOODS, ONNAGEGAANDE KI-KONSEPTE.** Nog geen vers is nagegaan nie. Hierdie teks is nie vir publikasie of liturgiese gebruik nie.
+**Status: LOODS.** Johannes 1:1 is nagegaan deur Christo. Elke ander konsepvers is nog ’n onnagegaande KI-konsep. Hierdie teks is nie vir publikasie of liturgiese gebruik nie.
 
 Etiket: **AI-assisted, reviewed by Christo** (Afrikaans: **AI-ondersteun, nagegaan deur Christo**)
 

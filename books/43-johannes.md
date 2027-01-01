@@ -2,9 +2,9 @@
 
 **Afrikaanse Ope Bybel**
 
-**AI-ondersteun, nagegaan deur Christo (konsep — nog nie nagegaan nie)**
+**AI-ondersteun, nagegaan deur Christo**
 
-AI-assisted, reviewed by Christo — draft; no verse has been reviewed yet.
+AI-assisted, reviewed by Christo. Johannes 1:1 has been reviewed; the rest of the book is not yet drafted.
 
 ## Bronne
 
@@ -24,5 +24,7 @@ AI-assisted, reviewed by Christo — draft; no verse has been reviewed yet.
 ### 1:1
 In die begin was die Woord, en die Woord was by God, en die Woord was God.
 
-status: ai-draft
+status: reviewed-by-christo
+nagegaan: 2027-01-01
 bron (BSB): In the beginning was the Word, and the Word was with God, and the Word was God.
+voetnoot: „by God”: letterlik „na God toe”; dui op ’n persoonlike verhouding, van aangesig tot aangesig.
